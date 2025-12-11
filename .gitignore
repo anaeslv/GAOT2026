@@ -1,0 +1,26 @@
+# Archivos temporales
+*.json
+!package.json
+!package-lock.json
+
+# Node modules
+node_modules/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de Figma temporales
+figma-data.json
+image-map.json
+fetch-*.js
+generate-*.js
+fix-*.js
+update-*.js
+download-*.js
+add-*.js
+regenerate-*.js
+
+# Logs
+*.log
+
